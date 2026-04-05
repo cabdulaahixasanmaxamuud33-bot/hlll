@@ -1,0 +1,13 @@
+body{
+    background-color: wheat;
+    font-size: medium;
+    color: red;
+    color: blue;
+    font-family: 'Times New Roman', Times, serif;}
+nav{float: right;}
+a{
+    text-decoration: none;
+}
+ul{
+    font-size: 20px;
+}
